@@ -2,9 +2,9 @@ __pycache__/
 *.pyc
 *.pyo
 logs/
-processed/
 *.log
 code_only.zip
+processed.zip
 archive (1)/
 .DS_Store
 *.egg-info/
